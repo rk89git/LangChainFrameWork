@@ -1,0 +1,14 @@
+langchain
+ipykernel
+python-dotenv
+openai
+pandas
+numpy
+langchain_community
+langchain_openai
+pypdf
+bs4
+arxiv
+pymupdf
+wikipedia
+langchain-text-splitters
